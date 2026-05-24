@@ -1,0 +1,24 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="18" y1="12" x2="102" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="logoGlow" x1="34" y1="24" x2="88" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="60" cy="60" r="52" fill="url(#logoGradient)"/>
+  <circle cx="60" cy="60" r="44" fill="#0B1222" fill-opacity="0.08"/>
+  <path d="M60 20C48.5 20 40 28.5 40 40C40 44.8 42 49.2 45 52.4C37.4 55.5 32 63 32 72C32 86.4 43.6 98 58 98H62C76.4 98 88 86.4 88 72C88 63 82.6 55.5 75 52.4C78 49.2 80 44.8 80 40C80 28.5 71.5 20 60 20Z" fill="url(#logoGlow)" fill-opacity="0.92"/>
+
+  <path d="M56 44C56 39.6 59.6 36 64 36C68.4 36 72 39.6 72 44V53H56V44Z" fill="#F8FAFC"/>
+  <path d="M49 56C49 51.6 52.6 48 57 48H63C67.4 48 71 51.6 71 56V66H49V56Z" fill="#F8FAFC"/>
+  <path d="M42 69C42 63.6 46.6 59 52 59H68C73.4 59 78 63.6 78 69V76H42V69Z" fill="#F8FAFC"/>
+
+  <path d="M44 85C51.8 92.5 68.2 92.5 76 85" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="86" cy="36" r="6" fill="#DBEAFE" fill-opacity="0.9"/>
+  <circle cx="92" cy="44" r="3" fill="#BFDBFE" fill-opacity="0.85"/>
+</svg>

@@ -3,679 +3,918 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Welcome to Aura Dental Studio—a premium, state-of-the-art dental practice. Experience digital dentistry, aesthetic smile design, dental implants, and professional care in a luxurious atmosphere.">
-  <meta name="keywords" content="dentist, cosmetic dentistry, dental implant, porcelain veneers, teeth whitening, invisalign, luxury dental clinic, Aura Dental Studio">
-  <title>Aura Dental Studio | Premium Aesthetic & Digital Dentistry</title>
-  
-  <!-- CSS Link -->
-  <link rel="stylesheet" crossorigin href="/assets/index-CKXU_ySj.css">
+  <title>Sharada Dental Clinic - Premium Implant & Family Dentistry</title>
+  <meta name="description" content="Welcome to Sharada Dental Clinic. Experience state-of-the-art dental care including implants, cosmetics, orthodontics, and virtual symptom checking. Book online.">
+  <script type="module" crossorigin src="/assets/index-g6tkqJuZ.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-AwfALgKs.css">
 </head>
 <body>
 
-  <!-- Floating Glassmorphic Header -->
-  <header class="header">
-    <div class="container header-container">
-      <a href="#" class="logo">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 2C6.5 2 5 6.5 5 11c0 3.5 2.5 6 6 8.5V22h2v-2.5c3.5-2.5 6-5 6-8.5 0-4.5-1.5-9-7-9zm0 16c-2.5-1.8-5-3.8-5-7 0-3.3 1.1-6.5 5-6.5s5 3.2 5 6.5c0 3.2-2.5 5.2-5 7z"/>
-          <circle cx="12" cy="10" r="1.5"/>
-        </svg>
-        <span>AURA<span style="font-weight: 300; color: var(--accent-gold);">STUDIO</span></span>
+  <!-- --- NAVIGATION HEADER --- -->
+  <header id="header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">
+        <img class="logo-icon" src="data:image/svg+xml,%3csvg%20width='120'%20height='120'%20viewBox='0%200%20120%20120'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cdefs%3e%3clinearGradient%20id='logoGradient'%20x1='18'%20y1='12'%20x2='102'%20y2='108'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%230EA5E9'/%3e%3cstop%20offset='1'%20stop-color='%2306B6D4'/%3e%3c/linearGradient%3e%3clinearGradient%20id='logoGlow'%20x1='34'%20y1='24'%20x2='88'%20y2='98'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23FFFFFF'%20stop-opacity='0.9'/%3e%3cstop%20offset='1'%20stop-color='%23FFFFFF'%20stop-opacity='0.1'/%3e%3c/linearGradient%3e%3c/defs%3e%3ccircle%20cx='60'%20cy='60'%20r='52'%20fill='url(%23logoGradient)'/%3e%3ccircle%20cx='60'%20cy='60'%20r='44'%20fill='%230B1222'%20fill-opacity='0.08'/%3e%3cpath%20d='M60%2020C48.5%2020%2040%2028.5%2040%2040C40%2044.8%2042%2049.2%2045%2052.4C37.4%2055.5%2032%2063%2032%2072C32%2086.4%2043.6%2098%2058%2098H62C76.4%2098%2088%2086.4%2088%2072C88%2063%2082.6%2055.5%2075%2052.4C78%2049.2%2080%2044.8%2080%2040C80%2028.5%2071.5%2020%2060%2020Z'%20fill='url(%23logoGlow)'%20fill-opacity='0.92'/%3e%3cpath%20d='M56%2044C56%2039.6%2059.6%2036%2064%2036C68.4%2036%2072%2039.6%2072%2044V53H56V44Z'%20fill='%23F8FAFC'/%3e%3cpath%20d='M49%2056C49%2051.6%2052.6%2048%2057%2048H63C67.4%2048%2071%2051.6%2071%2056V66H49V56Z'%20fill='%23F8FAFC'/%3e%3cpath%20d='M42%2069C42%2063.6%2046.6%2059%2052%2059H68C73.4%2059%2078%2063.6%2078%2069V76H42V69Z'%20fill='%23F8FAFC'/%3e%3cpath%20d='M44%2085C51.8%2092.5%2068.2%2092.5%2076%2085'%20stroke='%23F8FAFC'%20stroke-width='4'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3ccircle%20cx='86'%20cy='36'%20r='6'%20fill='%23DBEAFE'%20fill-opacity='0.9'/%3e%3ccircle%20cx='92'%20cy='44'%20r='3'%20fill='%23BFDBFE'%20fill-opacity='0.85'/%3e%3c/svg%3e" alt="Sharada Dental logo" />
+        <span>SHARADA <span class="gradient-text">DENTAL</span></span>
       </a>
       
-      <nav>
-        <ul class="nav-menu">
-          <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#smile-gallery" class="nav-link">Smile Makeovers</a></li>
-          <li><a href="#booking" class="nav-link">Online Booking</a></li>
-          <li><a href="#team" class="nav-link">Specialists</a></li>
-          <li><a href="#portal" class="nav-link">Patient Portal</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#book-appointment">Book Appointment</a>
+        <a href="#tooth-map">Interactive Diagnosis</a>
+        <a href="#services">Treatments</a>
+        <a href="#team">Specialists</a>
+        <a href="#dashboard">My Dashboard</a>
+        <a href="#contact">Contact</a>
       </nav>
       
-      <div class="nav-actions">
-        <!-- Light/Dark Mode Toggle -->
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark theme">
-          <!-- Moon Icon (Light Mode) -->
-          <svg class="moon-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
-          </svg>
-          <!-- Sun Icon (Dark Mode) -->
-          <svg class="sun-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a2 2 0 11-4 0 2 2 0 014 0z"></path>
-          </svg>
-        </button>
-        
-        <a href="#booking" class="btn btn-primary btn-sm" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">Book Online</a>
-        
-        <button class="menu-toggle" aria-label="Open mobile menu">
-          <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
+      <div class="nav-right">
+        <button class="btn btn-primary" onclick="openBookingWizard()">Book Appointment</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+          &#9776;
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
+  <!-- --- HERO SECTION --- -->
+  <section id="home" class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <div class="badge">
-          <svg style="width:16px;height:16px" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M6.267 3.455a.75.75 0 00-.708.523L4.547 7.05h-1.5a.75.75 0 00-.707.502L1.09 11.455a.75.75 0 00.707.995h1.5l1.012 3.072a.75.75 0 00.708.523h5.967a.75.75 0 00.708-.523l1.012-3.072h1.5a.75.75 0 00.707-.995L12.16 7.552a.75.75 0 00-.707-.502h-1.5L8.941 3.978a.75.75 0 00-.708-.523H6.267zm2.213 3.595L7.433 4.955l-1.047 3.09h1.794v-.995zm.5 3.995v1.99h1.794L9.727 9.95h-1.794v1.095z" clip-rule="evenodd"></path></svg>
-          <span>5-Star Premium Clinic</span>
+        <div class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24"><path d="M12,2L1,21H23L12,2M12,6L19.53,19H4.47L12,6M11,10V14H13V10H11M11,16V18H13V16H11Z"/></svg>
+          <span>Advanced Dental Technology Center</span>
         </div>
-        <h1>Redefining Modern <span class="text-gradient">Digital Dentistry</span></h1>
-        <p>Experience luxurious clinical care powered by state-of-the-art diagnostic technology, highly skilled specialists, and bespoke cosmetic artistry. We craft healthy, vibrant smiles tailored beautifully to your face.</p>
+        <h1>Elevating Your <br><span class="gradient-text">Dental Experience</span></h1>
+        <p>Find the right care faster with guided booking, a simple tooth symptom checker, and transparent treatment options. New here? Start with the quickest next step below.</p>
         
-        <div class="hero-ctas">
-          <a href="#booking" class="btn btn-primary">Schedule Appointment</a>
-          <a href="#services" class="btn btn-secondary">Explore Services</a>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="openBookingWizard()">Schedule Visit</button>
+          <a href="#tooth-map" class="btn btn-secondary">Explore Tooth Map</a>
         </div>
         
         <div class="hero-stats">
           <div class="stat-item">
-            <span class="stat-num">99.4%</span>
-            <span class="stat-label">Patient Satisfaction</span>
+            <h3>15+</h3>
+            <p>Years Excellence</p>
           </div>
           <div class="stat-item">
-            <span class="stat-num">12k+</span>
-            <span class="stat-label">Smiles Refined</span>
+            <h3>99.4%</h3>
+            <p>Smile Satisfaction</p>
           </div>
           <div class="stat-item">
-            <span class="stat-num">20+</span>
-            <span class="stat-label">Years Excellence</span>
+            <h3>10k+</h3>
+            <p>Happy Smiles</p>
           </div>
+        </div>
+
+        <div class="hero-guides">
+          <a href="#tooth-map" class="hero-guide-card">
+            <span class="guide-icon">🦷</span>
+            <strong>Check your symptom</strong>
+            <p>Tap a tooth and select the closest issue to see a guided recommendation.</p>
+          </a>
+          <a href="#services" class="hero-guide-card">
+            <span class="guide-icon">✨</span>
+            <strong>Compare treatments</strong>
+            <p>Browse our most common procedures with clear timelines and costs.</p>
+          </a>
+          <a href="#contact" class="hero-guide-card">
+            <span class="guide-icon">📍</span>
+            <strong>Visit the clinic</strong>
+            <p>Find our location, business hours, and the fastest way to get help.</p>
+          </a>
         </div>
       </div>
       
       <div class="hero-visual">
-        <div class="hero-image-wrapper">
-          <img src="assets/hero_bg.jpg" alt="Aura Dental Studio Interior" class="hero-img" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%23247277%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 1000%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23247277%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2240px%22 font-family=%22Outfit%22>AURA DENTAL STUDIO</text></svg>'">
+        <div class="visual-sphere">
+          <svg class="visual-icon" viewBox="0 0 24 24">
+            <path d="M12 2C8 2 6.5 5.5 6.5 7.5c0 2 1.5 3 2.5 3.5-3.5 1-5 4-5 7 0 3.3 2.7 6 6 6 3 0 4.5-2.5 4.5-4h-5v-2h5.5C15 15.5 16 13.5 16 11.5c0-1-.5-2.5-1.5-3.5C16 7 16 5.5 15 4c-.7-.7-1.7-1-3-2zm0 2c.8 0 1.2.6 1.3 1.5.1.9-.3 1.5-1.3 1.5S10.7 8.1 10.8 7.2C10.9 6.3 11.2 4 12 4z"/>
+          </svg>
+          <div class="floating-tag tag-1 glass-card">
+            <span>✨ Cosmetic Crowns</span>
+          </div>
+          <div class="floating-tag tag-2 glass-card">
+            <span>🦷 Advanced Implants</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- BOOK APPOINTMENT SHOWCASE --- -->
+  <section id="book-appointment" class="section-padding appointment-showcase">
+    <div class="container appointment-showcase-grid">
+      <div class="appointment-copy-block">
+        <p class="appointment-kicker">Book an appointment</p>
+        <h2>Choose a treatment, specialist, and time in a few guided steps.</h2>
+        <p>Our appointment flow is designed to reduce confusion and help you get the right care quickly. Select your service, confirm your dentist, and pick a convenient slot in just a few taps.</p>
+
+        <div class="appointment-benefits">
+          <div class="appointment-benefit-item">
+            <span>✓</span>
+            <div>
+              <strong>Live slot selection</strong>
+              <p>Choose from available morning and afternoon appointments.</p>
+            </div>
+          </div>
+          <div class="appointment-benefit-item">
+            <span>✓</span>
+            <div>
+              <strong>Specialist matching</strong>
+              <p>Pick the best doctor for implants, whitening, or family care.</p>
+            </div>
+          </div>
+          <div class="appointment-benefit-item">
+            <span>✓</span>
+            <div>
+              <strong>Saved confirmations</strong>
+              <p>Every booking is stored in your dashboard for easy tracking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card appointment-card">
+        <div class="appointment-card-top">
+          <p>Book now</p>
+          <span>3-step flow</span>
+        </div>
+        <h3>Book an appointment in minutes</h3>
+        <p class="appointment-card-copy">Choose your treatment, confirm the specialist, and pick a convenient date and time. No long forms and no guesswork.</p>
+
+        <div class="appointment-step-list">
+          <div>
+            <strong>01</strong>
+            <span>Select treatment</span>
+          </div>
+          <div>
+            <strong>02</strong>
+            <span>Choose a dentist</span>
+          </div>
+          <div>
+            <strong>03</strong>
+            <span>Pick a slot</span>
+          </div>
+        </div>
+
+        <div class="appointment-pills">
+          <span>Root Canal</span>
+          <span>Implants</span>
+          <span>Whitening</span>
+          <span>Aligners</span>
+        </div>
+
+        <div class="appointment-card-actions">
+          <button class="btn btn-primary" onclick="openBookingWizard()">Book an appointment now</button>
+          <a href="#dashboard" class="btn btn-secondary">View My Appointments</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- INTERACTIVE TOOTH MAP --- -->
+  <section id="tooth-map" class="section-padding tooth-map-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Interactive <span class="gradient-text">Visual Diagnostics</span></h2>
+        <p>Point out your issue visually! Click on any tooth in the dental arch below to indicate pain, missing teeth, cavities, or cosmetic goals, and let our clinic suggest the perfect restorative procedure.</p>
+      </div>
+      
+      <div class="tooth-map-grid">
+        <div class="tooth-map-info">
+          <h3>Visual Symptoms Analyzer</h3>
+          <p>This guided tooth selector is designed to make your first step easy: choose a tooth, pick the closest symptom, and see the best next action. You can always change your selection at any time.</p>
+          <div class="info-note">
+            <span>Helpful tip</span>
+            <p>If you are unsure which tooth is affected, start with the tooth that feels sore, looks changed, or is missing.</p>
+          </div>
+          
+          <div class="glass-card diagnostic-panel" id="diagnosticPanel">
+            <div class="diagnostic-header">
+              <span class="diagnostic-title" id="diagTitle">Tooth Diagnosis</span>
+              <span class="selected-tooth-badge" id="toothBadge">Tooth #11</span>
+            </div>
+            <p>What are you experiencing in this area? Select the closest symptom below to trigger our dental recommendation:</p>
+            
+            <div class="issue-options-grid">
+              <button class="issue-btn" onclick="selectToothIssue('pain')">
+                <span>⚡</span> Toothache / Sensitivity
+              </button>
+              <button class="issue-btn" onclick="selectToothIssue('cavity')">
+                <span>🕳️</span> Decay / Cavity
+              </button>
+              <button class="issue-btn" onclick="selectToothIssue('missing')">
+                <span>❌</span> Missing Tooth
+              </button>
+              <button class="issue-btn" onclick="selectToothIssue('cosmetic')">
+                <span>✨</span> Staining / Alignment
+              </button>
+            </div>
+            
+            <div class="diagnostic-recommendation" id="diagRecommend">
+              <p id="recommendText">Based on your symptom, we recommend a <strong>Root Canal Therapy</strong>.</p>
+              <button class="btn btn-primary" style="width: 100%; font-size: 0.9rem;" onclick="bookRecommendedService()">Book Selected Treatment Now</button>
+            </div>
+          </div>
+          
+          <div class="glass-card contact-item-card" id="mapPrompt">
+            <div class="contact-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M11,9H13V7H11V9M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20M11,17H13V11H11V17Z"/></svg>
+            </div>
+            <div class="contact-text-box">
+              <h4>Start with a tooth</h4>
+              <p>Tap any tooth in the arch chart, then choose the symptom that best matches what you feel. The recommendation will update instantly.</p>
+            </div>
+          </div>
         </div>
         
-        <!-- Floating Badges -->
-        <div class="floating-card floating-card-1">
-          <div class="avatar-stack">
-            <img src="assets/dentist_female.jpg" alt="Specialist Dr. Sterling" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%231a3d40%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2250%22/></svg>'">
-            <img src="assets/dentist_male.jpg" alt="Specialist Dr. Vance" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%23152d2f%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2250%22/></svg>'">
-          </div>
-          <div class="card-info">
-            <h4>Bespoke Smile Design</h4>
-            <p>Dual Specialist Consultation</p>
-          </div>
-        </div>
-
-        <div class="floating-card floating-card-2">
-          <div class="star-rating">
-            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-          </div>
-          <div class="card-info">
-            <h4>5.0 Rating</h4>
-            <p>Over 1,200 Verified Reviews</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section-header">
-        <h2>Expertly Designed Treatment Suite</h2>
-        <p>From essential preventive diagnostics to advanced dental reconstructions, each treatment is engineered for absolute structural longevity and natural beauty.</p>
-      </div>
-
-      <!-- Categories Filter Tabs -->
-      <div class="services-tabs">
-        <button class="tab-btn active" data-category="cosmetic">Cosmetics & Veneers</button>
-        <button class="tab-btn" data-category="orthodontics">Orthodontics (Invisalign)</button>
-        <button class="tab-btn" data-category="restorative">Restorations & Implants</button>
-        <button class="tab-btn" data-category="preventive">Preventive Diagnostics</button>
-      </div>
-
-      <!-- Dynamic Cards Container -->
-      <div class="services-grid">
-        <!-- Rendered dynamically by app.js -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Before & After Smile Gallery -->
-  <section class="section smile-gallery" id="smile-gallery">
-    <div class="container">
-      <div class="section-header">
-        <h2>Refining Confidence, One Smile Makeover</h2>
-        <p>Drag the slider bar left or right to explore actual clinical outcomes achieved using our handcrafted cosmetic veneers and orthodontic aligners.</p>
-      </div>
-
-      <div class="gallery-wrapper">
-        <!-- The Compare Slider Container -->
-        <div class="slider-container">
-          <!-- Before (Background bottom) -->
-          <img src="assets/smile_before.jpg" alt="Smile Restoration Before Treatment" class="slider-img img-before" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%232c2c2e%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%234a4030%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2240px%22 font-family=%22Outfit%22>BEFORE TREATMENT (SLIGHT STAINING)</text></svg>'">
-          
-          <!-- After (Overlay top, clipped) -->
-          <img src="assets/smile_after.jpg" alt="Smile Restoration After Treatment" class="slider-img img-after" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%232c2c2e%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 900%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%231a3d40%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2240px%22 font-family=%22Outfit%22>AFTER PREMIUM VENEERS & WHITENING</text></svg>'">
-          
-          <!-- Label Badges -->
-          <span class="slider-label label-before">Before Care</span>
-          <span class="slider-label label-after">Aura Smile Design</span>
-
-          <!-- Sliding Handle Indicator -->
-          <div class="slider-handle">
-            <div class="handle-button">
-              <svg style="width: 18px; height: 18px" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 4 4 4m8 0l4-4-4-4"></path>
-              </svg>
-            </div>
-          </div>
-        </div>
-
-        <div class="gallery-info">
-          <div class="gallery-info-item">
-            <h4>Bespoke Porcelain Veneers</h4>
-            <p>10 Veneers handcrafted to natural facial structures</p>
-          </div>
-          <div class="gallery-info-item">
-            <h4>Clinical Duration</h4>
-            <p>Completed in just 2 clinic visits</p>
-          </div>
-          <div class="gallery-info-item">
-            <h4>Outcome</h4>
-            <p>Restored facial harmony, improved occlusion</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Online Booking Wizard -->
-  <section class="section booking-section" id="booking">
-    <div class="container">
-      <div class="section-header">
-        <h2>Schedule Your Signature Visit</h2>
-        <p>Book your cosmetic consultation or regular dental hygiene visit. Connect directly with our specialists using our live-scheduling interface.</p>
-      </div>
-
-      <div class="booking-card">
-        <!-- Wizard Header / Progress -->
-        <div class="booking-header">
-          <div class="booking-header-info">
-            <h3 id="wizard-title">Aura Scheduling Suite</h3>
-            <p id="wizard-subtitle">Select your clinical procedure preference</p>
-          </div>
-          <div class="steps-indicator">
-            <span class="step-dot active" data-step="1"></span>
-            <span class="step-dot" data-step="2"></span>
-            <span class="step-dot" data-step="3"></span>
-            <span class="step-dot" data-step="4"></span>
-            <span class="step-dot" data-step="5"></span>
-          </div>
-        </div>
-
-        <!-- Wizard Body -->
-        <div class="booking-body">
-          <!-- Step 1: Select Service -->
-          <div class="wizard-step active" id="step-1">
-            <h4 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Choose a treatment category or service:</h4>
-            <div class="booking-services-grid">
-              <!-- Rendered dynamically by app.js -->
-            </div>
-          </div>
-
-          <!-- Step 2: Select Dentist -->
-          <div class="wizard-step" id="step-2">
-            <h4 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Select your dental specialist:</h4>
-            <div class="booking-doctors-grid">
-              <!-- Rendered dynamically by app.js -->
-            </div>
-          </div>
-
-          <!-- Step 3: Date & Time Scheduler -->
-          <div class="wizard-step" id="step-3">
-            <h4 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Choose date & time availability:</h4>
-            <div class="scheduler-container">
-              <!-- Calendar Left -->
-              <div class="calendar-widget">
-                <div class="calendar-header">
-                  <button id="cal-prev" class="cal-nav">&larr;</button>
-                  <span class="calendar-title">May 2026</span>
-                  <button id="cal-next" class="cal-nav">&rarr;</button>
-                </div>
-                <div class="calendar-grid">
-                  <span class="cal-day-label">Su</span>
-                  <span class="cal-day-label">Mo</span>
-                  <span class="cal-day-label">Tu</span>
-                  <span class="cal-day-label">We</span>
-                  <span class="cal-day-label">Th</span>
-                  <span class="cal-day-label">Fr</span>
-                  <span class="cal-day-label">Sa</span>
-                  <!-- Generated by JS -->
-                </div>
-              </div>
-
-              <!-- Time Slots Right -->
-              <div class="time-slots-widget">
-                <h4>Available Hours:</h4>
-                <div class="slots-grid">
-                  <div style="color:var(--text-muted); font-size: 0.85rem;">Please select a date from the calendar...</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 4: Patient Info Form -->
-          <div class="wizard-step" id="step-4">
-            <h4 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Complete Patient Registration:</h4>
-            <form id="booking-patient-form">
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="patient-name">FULL NAME *</label>
-                  <input type="text" id="patient-name" class="form-control" placeholder="Arthur Pendelton" required>
-                </div>
-                <div class="form-group">
-                  <label for="patient-email">EMAIL ADDRESS *</label>
-                  <input type="email" id="patient-email" class="form-control" placeholder="arthur.pen@outlook.com" required>
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="patient-phone">MOBILE PHONE NUMBER *</label>
-                <input type="tel" id="patient-phone" class="form-control" placeholder="+1 (555) 342-9981" required>
-              </div>
-              <div class="form-group">
-                <label for="patient-notes">REASON FOR VISIT & MEDICAL NOTES (OPTIONAL)</label>
-                <textarea id="patient-notes" class="form-control" placeholder="Explain your dental needs or if you have teeth sensitivities..."></textarea>
-              </div>
-            </form>
-          </div>
-
-          <!-- Step 5: Confirmed Receipt State -->
-          <div class="wizard-step" id="step-5">
-            <div class="booking-confirm-wrapper">
-              <div class="confirm-icon">
-                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                </svg>
-              </div>
-              <h3>Appointment Confirmed!</h3>
-              <p style="color: var(--text-muted); max-width: 500px; font-size: 0.95rem;">Thank you. Your request is finalized in our dental record management system. An SMS text with directions is heading to your phone shortly.</p>
-
-              <!-- Styled Digital Ticket -->
-              <div class="appointment-card">
-                <div class="ap-header">
-                  <span class="ap-title">AURA STUDIO VISIT TICKET</span>
-                  <div style="font-size:0.75rem; color: var(--text-muted); margin-top: 0.15rem;">PATIENT COPAY APPOINTMENT</div>
-                </div>
-                <div class="ap-body">
-                  <div>
-                    <span class="ap-item-label">Treatment</span>
-                    <div class="ap-item-val" id="ap-service">Laser Whitening</div>
-                  </div>
-                  <div>
-                    <span class="ap-item-label">Specialist</span>
-                    <div class="ap-item-val" id="ap-doctor">Dr. Evelyn Sterling</div>
-                  </div>
-                  <div>
-                    <span class="ap-item-label">Schedule Date</span>
-                    <div class="ap-item-val" id="ap-datetime">June 18, 2026 at 10:30 AM</div>
-                  </div>
-                  <div>
-                    <span class="ap-item-label">Registered Patient</span>
-                    <div class="ap-item-val" id="ap-patient">Arthur Pendelton</div>
-                  </div>
-                </div>
-                <div class="ap-footer">
-                  <div>
-                    <span class="ap-item-label">ESTIMATED CO-PAY</span>
-                    <div class="ap-item-val" id="ap-receipt" style="font-size: 1.2rem; color: var(--accent-teal)">$450.00</div>
-                  </div>
-                  <div class="ap-qr" aria-label="Simulated clinical entrance QR code">
-                    <!-- Standard vector graphics QR mock -->
-                    <svg style="width:48px;height:48px" viewBox="0 0 24 24">
-                      <path d="M3 3h8v8H3zm2 2v4h4V5zm12-2h8v8h-8zm2 2v4h4V5zM3 13h8v8H3zm2 2v4h4v-4zm15-2h2v2h-2zm-2 2h2v2h-2zm2 2h2v2h-2zm-2 2h2v2h-2zm2-6h2v2h-2zm-2 2v2h-2v-2zm-2 2h2v2h-2zm-2-4h2v2h-2zm0 4h2v2h-2z" fill="currentColor"/>
-                    </svg>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Wizard Nav Actions Footer -->
-        <div class="booking-footer">
-          <button id="wizard-prev" class="btn btn-secondary">Go Back</button>
-          <button id="wizard-next" class="btn btn-primary">Continue</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Specialists/Team Section -->
-  <section class="section" id="team">
-    <div class="container">
-      <div class="section-header">
-        <h2>A Team of Accredited Specialists</h2>
-        <p>Our clinicians are global leaders in biomimetic restorable systems and invisible orthodontics, boasting credentials from Top Ivy League research institutes.</p>
-      </div>
-
-      <div class="team-grid">
-        <!-- Card 1 -->
-        <div class="team-card">
-          <div class="team-img-wrapper">
-            <img src="assets/dentist_female.jpg" alt="Dr. Evelyn Sterling Specialist" class="team-img" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%23247277%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23247277%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2224px%22 font-family=%22Outfit%22>DR. STERLING</text></svg>'">
-          </div>
-          <div class="team-info">
-            <span class="team-role">Director of Cosmetic Artistry</span>
-            <h3>Dr. Evelyn Sterling, DDS</h3>
-            <p class="team-bio">Accredited by the American Academy of Cosmetic Dentistry (AACD). Specializes in non-prep microscopic porcelain veneers and dynamic full-mouth smile reconstructions.</p>
-            <div class="team-footer">
-              <span style="font-size: 0.8rem; font-weight:600; color: var(--text-muted)">Columbia University Dental</span>
-              <a href="#booking" class="btn-text">Schedule &rarr;</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="team-card">
-          <div class="team-img-wrapper">
-            <img src="assets/dentist_male.jpg" alt="Dr. Marcus Vance Specialist" class="team-img" onerror="this.src='data:image/svg+xml;utf8,<svg fill=%22%23247277%22 xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 400%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23247277%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-size=%2224px%22 font-family=%22Outfit%22>DR. VANCE</text></svg>'">
-          </div>
-          <div class="team-info">
-            <span class="team-role">Senior Invisalign Orthodontist</span>
-            <h3>Dr. Marcus Vance, DMD, MSD</h3>
-            <p class="team-bio">Board-Certified Orthodontist with over 15 years crafting flawless alignments using clean, metal-free cosmetic aligners and developmental growth guidelines.</p>
-            <div class="team-footer">
-              <span style="font-size: 0.8rem; font-weight:600; color: var(--text-muted)">Harvard Dental Medicine</span>
-              <a href="#booking" class="btn-text">Schedule &rarr;</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Simulated Patient Portal Dashboard -->
-  <section class="section portal-section" id="portal">
-    <div class="container">
-      <div class="section-header">
-        <h2>Simulated Patient Care Portal</h2>
-        <p>Access active records, upcoming appointment dates, pending copay balance sheets, and examine your tooth status chart using our anatomical portal interface.</p>
-      </div>
-
-      <div class="portal-container">
-        <!-- Sidebar Navigation -->
-        <aside class="portal-sidebar">
-          <div class="portal-user">
-            <div class="portal-avatar">AP</div>
-            <div class="portal-userinfo">
-              <div class="portal-username">Arthur Pendelton</div>
-              <div class="portal-usermeta">Patient ID: #22981-A</div>
-            </div>
-          </div>
-          
-          <ul class="portal-nav">
-            <li>
-              <button class="portal-nav-btn active" data-pane="chart">
-                <svg style="width:18px;height:18px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 002 2h2a2 2 0 002-2"></path></svg>
-                My Dental Chart
-              </button>
-            </li>
-            <li>
-              <button class="portal-nav-btn" data-pane="appt">
-                <svg style="width:18px;height:18px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                Appointments
-              </button>
-            </li>
-            <li>
-              <button class="portal-nav-btn" data-pane="billing">
-                <svg style="width:18px;height:18px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 8h6m-5 2h3m2 3h2m-9 1h9M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"></path></svg>
-                Invoices & Billing
-              </button>
-            </li>
-          </ul>
-        </aside>
-
-        <!-- Main portal viewport -->
-        <main class="portal-main">
-          <!-- OTP Login Mask Overlay -->
-          <div class="portal-login-overlay">
-            <div class="portal-login-card">
-              <svg style="width:60px;height:60px;color:var(--accent-gold);margin:0 auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-              </svg>
-              <h3>Secure Patient Login</h3>
-              <p>Authorize access to view dental history charts. Enter your registered mobile number for a simulated one-time passcode confirmation.</p>
-              
-              <div class="form-group" style="text-align: left;">
-                <label for="portal-phone-input">REGISTERED MOBILE PHONE</label>
-                <input type="tel" id="portal-phone-input" class="form-control" placeholder="+1 (555) 342-9981" value="+1 (555) 342-9981">
-              </div>
-              <button id="portal-login-btn" class="btn btn-primary" style="width:100%">Send Passcode</button>
-            </div>
-          </div>
-
-          <!-- PANE 1: DENTAL CHART (Default) -->
-          <div class="portal-pane active" id="pane-chart">
-            <div style="display:flex;justify-content:space-between;align-items:flex-start">
-              <div>
-                <h3 style="font-size:1.5rem">Anatomical Dental Chart</h3>
-                <p style="color:var(--text-muted);font-size:0.9rem">Select individual teeth to review diagnostic histories, fillings, or upcoming treatment proposals.</p>
-              </div>
-              <div class="dental-legend">
-                <div class="legend-item"><span class="legend-color color-healthy"></span><span>Sound</span></div>
-                <div class="legend-item"><span class="legend-color color-treated"></span><span>Restored</span></div>
-                <div class="legend-item"><span class="legend-color color-needed"></span><span>Needs Care</span></div>
-              </div>
-            </div>
-
-            <!-- Visual grid mapping teeth structures -->
-            <div class="dental-chart-wrapper">
-              <div class="teeth-grid-container">
-                <!-- Upper Arch (1 to 16) -->
-                <div class="teeth-row teeth-row-upper">
-                  <!-- Generated by JS -->
-                </div>
-                
-                <!-- Lower Arch (17 to 32) -->
-                <div class="teeth-row teeth-row-lower">
-                  <!-- Generated by JS -->
-                </div>
-              </div>
-            </div>
-
-            <!-- Detail panel for selected tooth -->
-            <div class="chart-info-panel">
-              <div class="selected-tooth-details">
-                <h5 id="selected-tooth-name">Tooth #3 - Upper Right First Molar</h5>
-                <p id="selected-tooth-notes">Composite resin filling placed in 2023. Restored margins are sound, no surrounding decay observed.</p>
-              </div>
-              <div>
-                <span id="selected-tooth-status" class="bill-status status-paid" style="font-weight:700">SOUND</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- PANE 2: APPOINTMENTS -->
-          <div class="portal-pane" id="pane-appt">
-            <h3 style="font-size:1.5rem;margin-bottom:0.5rem">Your Scheduled Appointments</h3>
-            <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:2rem">Review or reschedule your dental visits. Dynamic updates sync immediately after finalizing bookings above.</p>
+        <div class="tooth-map-board">
+          <div class="arch-container">
+            <span class="arch-label">Upper Dental Arch</span>
             
-            <div id="upcoming-appointments-wrapper" style="display:flex; flex-direction:column; gap: 1rem;">
-              <div style="text-align:center; padding: 3rem; border: 1px dashed var(--border-light); border-radius: var(--radius-md); color: var(--text-muted);">
-                <p>No upcoming visits scheduled in the system. Use our scheduler above to plan your next visit.</p>
-                <a href="#booking" class="btn btn-secondary btn-sm" style="margin-top: 1rem;">Book Now</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- PANE 3: BILLING -->
-          <div class="portal-pane" id="pane-billing">
-            <h3 style="font-size:1.5rem;margin-bottom:0.5rem">Invoices & Statements</h3>
-            <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:2rem">Review past diagnostic bills and outstanding insurance copays managed under your account.</p>
-            
-            <div class="billing-history">
-              <div class="bill-row">
-                <div>
-                  <h4 style="font-size:1.05rem">Signature Ceramic Dental Crown</h4>
-                  <p style="color:var(--text-muted);font-size:0.8rem">INV-2026-9812 &bull; Oct 14, 2025</p>
-                </div>
-                <div style="text-align:right">
-                  <div style="font-weight:700;font-size:1.1rem">$950.00</div>
-                  <span class="bill-status status-paid">PAID</span>
-                </div>
-              </div>
+            <!-- UPPER ARCH SVG -->
+            <svg class="tooth-svg" viewBox="0 0 400 120">
+              <!-- Molar Left -->
+              <g class="tooth-group" data-tooth-id="18" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 37.5 72 Q 35.5 62, 45.5 62 Q 55.5 62, 53.5 72 Q 54.5 82, 45.5 84 Q 36.5 82, 37.5 72 Z"/>
+                <text class="tooth-text" x="45.5" y="75">18</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="17" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 46.5 59 Q 44.5 49, 54.5 49 Q 64.5 49, 62.5 59 Q 63.5 69, 54.5 71 Q 45.5 69, 46.5 59 Z"/>
+                <text class="tooth-text" x="54.5" y="62">17</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="16" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 60.5 47 Q 58.5 37, 68.5 37 Q 78.5 37, 76.5 47 Q 77.5 57, 68.5 59 Q 59.5 57, 60.5 47 Z"/>
+                <text class="tooth-text" x="68.5" y="50">16</text>
+              </g>
               
-              <div class="bill-row">
-                <div>
-                  <h4 style="font-size:1.05rem">Routine Cleaning & Cavity Sealants</h4>
-                  <p style="color:var(--text-muted);font-size:0.8rem">INV-2026-8841 &bull; May 12, 2025</p>
-                </div>
-                <div style="text-align:right">
-                  <div style="font-weight:700;font-size:1.1rem">$270.00</div>
-                  <span class="bill-status status-paid">PAID</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </main>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Interactive Map Section -->
-  <section class="section" id="contact">
-    <div class="container contact-grid">
-      <!-- Info Column Left -->
-      <div class="contact-info">
-        <div>
-          <h2 style="font-size:2.5rem;margin-bottom:1rem">Visit Our Studio</h2>
-          <p style="color:var(--text-muted)">Enjoy premium dental care in a clinical environment styled like a high-end luxury wellness lounge. Easily accessible with valet parking services.</p>
-        </div>
-
-        <!-- Clinic Live Status Widget -->
-        <div id="status-indicator-widget" class="status-indicator-widget">
-          <div class="status-pulse open"></div>
-          <div class="status-widget-text">
-            <h4 class="status-title">OPEN NOW</h4>
-            <p class="status-meta">We are open! Closes at 6:00 PM (Local Time)</p>
-          </div>
-        </div>
-
-        <div class="contact-details">
-          <div class="contact-item">
-            <div class="contact-item-icon">
-              <svg style="width:18px;height:18px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-            </div>
-            <div class="contact-item-text">
-              <h5>LOCATION</h5>
-              <p>750 Fifth Avenue, Suite 1200, New York, NY 10019</p>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-item-icon">
-              <svg style="width:18px;height:18px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-            </div>
-            <div class="contact-item-text">
-              <h5>TELEPHONE</h5>
-              <p>+1 (212) 555-8830 &bull; +1 (212) 555-8835</p>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-item-icon">
-              <svg style="width:18px;height:18px" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-            </div>
-            <div class="contact-item-text">
-              <h5>EMAIL CONTACT</h5>
-              <p>concierge@auradentalstudio.com</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Map Blueprint Right -->
-      <div class="map-canvas-mockup" id="map-canvas-container">
-        <!-- Canvas injected by JS -->
-        
-        <!-- Hover Address Card -->
-        <div class="map-card">
-          <h4>Aura Dental Studio</h4>
-          <p>Fifth Ave Penthouse Medical Suite 1200</p>
-          <div style="font-size:0.75rem; font-weight:600; color:var(--accent-teal)">Valet Parking Available</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Multi-Column Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#" class="footer-logo">
-            <svg viewBox="0 0 24 24">
-              <path d="M12 2C6.5 2 5 6.5 5 11c0 3.5 2.5 6 6 8.5V22h2v-2.5c3.5-2.5 6-5 6-8.5 0-4.5-1.5-9-7-9zm0 16c-2.5-1.8-5-3.8-5-7 0-3.3 1.1-6.5 5-6.5s5 3.2 5 6.5c0 3.2-2.5 5.2-5 7z"/>
-              <circle cx="12" cy="10" r="1.5"/>
+              <!-- Premolars Left -->
+              <g class="tooth-group" data-tooth-id="15" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 81 Q 79 38, 87 38 Q 95 38, 93 46 Q 94 54, 87 56 Q 80 54, 81 46 Z"/>
+                <text class="tooth-text" x="87" y="49">15</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="14" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 103 Q 101 29, 109 29 Q 117 29, 115 37 Q 116 45, 109 47 Q 102 45, 103 37 Z"/>
+                <text class="tooth-text" x="109" y="40">14</text>
+              </g>
+              
+              <!-- Canine Left -->
+              <g class="tooth-group" data-tooth-id="13" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 128 22 Q 133 16, 138 22 Q 139 30, 133 32 Q 127 30, 128 22 Z"/>
+                <text class="tooth-text" x="133" y="25">13</text>
+              </g>
+              
+              <!-- Incisors Left/Right -->
+              <g class="tooth-group" data-tooth-id="12" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 155 17 Q 159 13, 163 17 Q 164 25, 159 25 Q 154 25, 155 17 Z"/>
+                <text class="tooth-text" x="159" y="20">12</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="11" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 183 13 Q 187 9, 191 13 Q 192 21, 187 21 Q 182 21, 183 13 Z"/>
+                <text class="tooth-text" x="187" y="16">11</text>
+              </g>
+              
+              <g class="tooth-group" data-tooth-id="21" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 209 13 Q 213 9, 217 13 Q 218 21, 213 21 Q 208 21, 209 13 Z"/>
+                <text class="tooth-text" x="213" y="16">21</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="22" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 237 17 Q 241 13, 245 17 Q 246 25, 241 25 Q 236 25, 237 17 Z"/>
+                <text class="tooth-text" x="241" y="20">22</text>
+              </g>
+              
+              <!-- Canine Right -->
+              <g class="tooth-group" data-tooth-id="23" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 262 22 Q 267 16, 272 22 Q 273 30, 267 32 Q 261 30, 262 22 Z"/>
+                <text class="tooth-text" x="267" y="25">23</text>
+              </g>
+              
+              <!-- Premolars Right -->
+              <g class="tooth-group" data-tooth-id="24" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 285 29 Q 293 29, 291 37 Q 292 45, 285 47 Q 278 45, 279 37 Q 277 29, 285 29 Z"/>
+                <text class="tooth-text" x="285" y="40">24</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="25" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 307 38 Q 315 38, 313 46 Q 314 54, 307 56 Q 300 54, 301 46 Q 299 38, 307 38 Z"/>
+                <text class="tooth-text" x="307" y="49">25</text>
+              </g>
+              
+              <!-- Molars Right -->
+              <g class="tooth-group" data-tooth-id="26" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 321 47 Q 331 37, 331 47 Q 332 57, 323 59 Q 314 57, 315 47 Q 313 37, 321 47 Z"/>
+                <text class="tooth-text" x="323" y="50">26</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="27" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 335 59 Q 345 49, 345 59 Q 346 69, 337 71 Q 328 69, 329 59 Q 327 49, 335 59 Z"/>
+                <text class="tooth-text" x="337" y="62">27</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="28" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 344 72 Q 354 62, 354 72 Q 355 82, 346 84 Q 337 82, 338 72 Q 336 62, 344 72 Z"/>
+                <text class="tooth-text" x="346" y="75">28</text>
+              </g>
             </svg>
-            <span>AURA<span style="font-weight: 300; color: var(--accent-gold);">STUDIO</span></span>
-          </a>
-          <p>Blending technological innovations, biomimetic diagnostics, and exquisite micro-aesthetic restorations in a high-end wellness framework.</p>
+            
+            <span class="arch-label">Lower Dental Arch</span>
+            
+            <!-- LOWER ARCH SVG -->
+            <svg class="tooth-svg" viewBox="0 0 400 120">
+              <!-- Molars Left -->
+              <g class="tooth-group" data-tooth-id="48" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 37.5 32 Q 35.5 42, 45.5 42 Q 55.5 42, 53.5 32 Q 54.5 22, 45.5 20 Q 36.5 22, 37.5 32 Z"/>
+                <text class="tooth-text" x="45.5" y="32">48</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="47" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 46.5 45 Q 44.5 55, 54.5 55 Q 64.5 55, 62.5 45 Q 63.5 35, 54.5 33 Q 45.5 35, 46.5 45 Z"/>
+                <text class="tooth-text" x="54.5" y="45">47</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="46" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 60.5 57 Q 58.5 67, 68.5 67 Q 78.5 67, 76.5 57 Q 77.5 47, 68.5 45 Q 59.5 47, 60.5 57 Z"/>
+                <text class="tooth-text" x="68.5" y="57">46</text>
+              </g>
+              
+              <!-- Premolars Left -->
+              <g class="tooth-group" data-tooth-id="45" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 81 Q 79 56, 87 56 Q 95 56, 93 64 Q 94 72, 87 74 Q 80 72, 81 64 Z"/>
+                <text class="tooth-text" x="87" y="66">45</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="44" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 103 Q 101 65, 109 65 Q 117 65, 115 73 Q 116 81, 109 83 Q 102 81, 103 73 Z"/>
+                <text class="tooth-text" x="109" y="75">44</text>
+              </g>
+              
+              <!-- Canine Left -->
+              <g class="tooth-group" data-tooth-id="43" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 128 82 Q 133 88, 138 82 Q 139 74, 133 72 Q 127 74, 128 82 Z"/>
+                <text class="tooth-text" x="133" y="81">43</text>
+              </g>
+              
+              <!-- Incisors Left/Right -->
+              <g class="tooth-group" data-tooth-id="42" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 155 87 Q 159 91, 163 87 Q 164 79, 159 79 Q 154 79, 155 87 Z"/>
+                <text class="tooth-text" x="159" y="86">42</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="41" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 183 91 Q 187 95, 191 91 Q 192 83, 187 83 Q 182 83, 183 91 Z"/>
+                <text class="tooth-text" x="187" y="90">41</text>
+              </g>
+              
+              <g class="tooth-group" data-tooth-id="31" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 209 91 Q 213 95, 217 91 Q 218 83, 213 83 Q 208 83, 209 91 Z"/>
+                <text class="tooth-text" x="213" y="90">31</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="32" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 237 87 Q 241 91, 245 87 Q 246 79, 241 79 Q 236 79, 237 87 Z"/>
+                <text class="tooth-text" x="241" y="86">32</text>
+              </g>
+              
+              <!-- Canine Right -->
+              <g class="tooth-group" data-tooth-id="33" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 262 82 Q 267 88, 272 82 Q 273 74, 267 72 Q 261 74, 262 82 Z"/>
+                <text class="tooth-text" x="267" y="81">33</text>
+              </g>
+              
+              <!-- Premolars Right -->
+              <g class="tooth-group" data-tooth-id="34" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 285 75 Q 293 75, 291 83 Q 292 91, 285 93 Q 278 91, 279 83 Q 277 75, 285 75 Z"/>
+                <text class="tooth-text" x="285" y="84">34</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="35" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 307 66 Q 315 66, 313 74 Q 314 82, 307 84 Q 300 82, 301 74 Q 299 66, 307 66 Z"/>
+                <text class="tooth-text" x="307" y="75">35</text>
+              </g>
+              
+              <!-- Molars Right -->
+              <g class="tooth-group" data-tooth-id="36" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 321 57 Q 331 47, 331 57 Q 332 67, 323 69 Q 314 67, 315 57 Q 313 47, 321 57 Z"/>
+                <text class="tooth-text" x="323" y="57">36</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="37" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 335 45 Q 345 35, 345 45 Q 346 55, 337 57 Q 328 55, 329 45 Q 327 35, 335 45 Z"/>
+                <text class="tooth-text" x="337" y="45">37</text>
+              </g>
+              <g class="tooth-group" data-tooth-id="38" onclick="clickTooth(this)">
+                <path class="tooth-path" d="M 344 32 Q 354 22, 354 32 Q 355 42, 346 44 Q 337 42, 338 32 Q 336 22, 344 32 Z"/>
+                <text class="tooth-text" x="346" y="32">38</text>
+              </g>
+            </svg>
+          </div>
           
-          <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Aura Studio Instagram">
-              <svg style="width:16px;height:16px" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-            </a>
-            <a href="#" class="social-btn" aria-label="Aura Studio Facebook">
-              <svg style="width:16px;height:16px" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
-            </a>
+          <div class="map-legend">
+            <div class="legend-item">
+              <span class="legend-color legend-healthy"></span>
+              <span>Healthy / Undiagnosed</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-color legend-selected"></span>
+              <span>Selected Tooth</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-color legend-issue"></span>
+              <span>Flagged Issue</span>
+            </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="footer-col">
-          <h4>Clinical Services</h4>
-          <ul class="footer-links">
-            <li><a href="#services">Porcelain Veneers</a></li>
-            <li><a href="#services">Clear Invisalign</a></li>
-            <li><a href="#services">Dental Implants</a></li>
-            <li><a href="#services">Teeth Whitening</a></li>
-          </ul>
+  <!-- --- SERVICES / TREATMENTS SECTION --- -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Clinical <span class="gradient-text">Dental Treatments</span></h2>
+        <p>Providing specialized biology-first dental care. Click a category tab below to filter our clinical treatments portfolio.</p>
+      </div>
+      
+      <div class="services-tabs">
+        <button class="tab-btn active" onclick="filterServices('all')">All Treatments</button>
+        <button class="tab-btn" onclick="filterServices('preventive')">Preventive</button>
+        <button class="tab-btn" onclick="filterServices('restorative')">Restorative</button>
+        <button class="tab-btn" onclick="filterServices('cosmetic')">Cosmetic / Ortho</button>
+      </div>
+      
+      <div class="services-grid" id="servicesGrid">
+        <!-- Card 1 -->
+        <div class="glass-card service-card" data-category="restorative">
+          <div class="service-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,6V12H16V14H9V6H11Z"/></svg>
+          </div>
+          <h3>Root Canal Therapy (RCT)</h3>
+          <p>Rescue infected teeth and eliminate toothache through meticulous biologically sealed root canal treatments featuring high-magnification endodontic procedures.</p>
+          <div class="service-details">
+            <span class="service-meta">Duration: <span>45-60 min</span></span>
+            <span class="service-learn-more" onclick="activateServiceBooking('Root Canal Therapy (RCT)')">Book Visit &rarr;</span>
+          </div>
         </div>
-
-        <div class="footer-col">
-          <h4>Clinic Practice</h4>
-          <ul class="footer-links">
-            <li><a href="#team">Our Specialists</a></li>
-            <li><a href="#portal">Patient Portal</a></li>
-            <li><a href="#booking">Book Appointment</a></li>
-            <li><a href="#contact">Map & Location</a></li>
-          </ul>
+        
+        <!-- Card 2 -->
+        <div class="glass-card service-card" data-category="restorative">
+          <div class="service-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M19,4H15V2H9V4H5A2,2 0 0,0 3,6V20A2,2 0 0,0 5,22H19A2,2 0 0,0 21,20V6A2,2 0 0,0 19,4M19,20H5V6H19V20M12,8A3,3 0 1,0 15,11A3,3 0 0,0 12,8Z"/></svg>
+          </div>
+          <h3>Premium Dental Implants</h3>
+          <p>Restore chewing efficiency and facial aesthetics with permanent biocompatible titanium or ceramic implants topped with custom biological zirconia crowns.</p>
+          <div class="service-details">
+            <span class="service-meta">Duration: <span>90-120 min</span></span>
+            <span class="service-learn-more" onclick="activateServiceBooking('Premium Dental Implants')">Book Visit &rarr;</span>
+          </div>
         </div>
-
-        <div class="footer-col">
-          <h4>Clinical Hours</h4>
-          <ul class="footer-links" style="font-size: 0.9rem;">
-            <li>Mon - Fri: 8:00 AM - 6:00 PM</li>
-            <li>Saturday: 9:00 AM - 3:00 PM</li>
-            <li>Sunday: Emergency Cases Only</li>
-          </ul>
+        
+        <!-- Card 3 -->
+        <div class="glass-card service-card" data-category="cosmetic">
+          <div class="service-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6V10H16V12H12V16H10V12H6V10H10V6H12Z"/></svg>
+          </div>
+          <h3>Laser Teeth Whitening</h3>
+          <p>Brighten your teeth by up to 8 shades in a single clinical session. Our low-sensitivity cold-light laser whitening is safe for enamel and gives instant results.</p>
+          <div class="service-details">
+            <span class="service-meta">Duration: <span>45 min</span></span>
+            <span class="service-learn-more" onclick="activateServiceBooking('Laser Teeth Whitening')">Book Visit &rarr;</span>
+          </div>
+        </div>
+        
+        <!-- Card 4 -->
+        <div class="glass-card service-card" data-category="cosmetic">
+          <div class="service-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+          </div>
+          <h3>Invisalign Clear Aligners</h3>
+          <p>Perfect your smile alignment comfortably and invisibly. Custom-crafted, transparent dynamic thermoplastic retainers align teeth without metal braces.</p>
+          <div class="service-details">
+            <span class="service-meta">Duration: <span>30 min</span></span>
+            <span class="service-learn-more" onclick="activateServiceBooking('Invisalign Clear Aligners')">Book Visit &rarr;</span>
+          </div>
+        </div>
+        
+        <!-- Card 5 -->
+        <div class="glass-card service-card" data-category="preventive">
+          <div class="service-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M11,10V6H13V10H17V12H13V16H11V12H7V10H11Z"/></svg>
+          </div>
+          <h3>Advanced Hygiene & Scaling</h3>
+          <p>Prevent periodontal disease through state-of-the-art ultrasonic scale cleans, soft airflow polish, and clinical remineralization treatments.</p>
+          <div class="service-details">
+            <span class="service-meta">Duration: <span>30-45 min</span></span>
+            <span class="service-learn-more" onclick="activateServiceBooking('Advanced Hygiene & Scaling')">Book Visit &rarr;</span>
+          </div>
+        </div>
+        
+        <!-- Card 6 -->
+        <div class="glass-card service-card" data-category="restorative">
+          <div class="service-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12,2C6.5,2 2,6.5 2,12C2,17.5 6.5,22 12,22C17.5,22 22,17.5 22,12C22,6.5 17.5,2 12,2M12,4C16.4,4 20,7.6 20,12C20,13.9 19.3,15.6 18.2,17L17,15.8C17.6,14.7 18,13.4 18,12C18,8.7 15.3,6 12,6C10.6,6 9.3,6.4 8.2,7L7,5.8C8.4,4.7 10.1,4 12,4M12,8C14.2,8 16,9.8 16,12C16,13 15.6,14 15,14.8L13.8,13.6C14,13.1 14.1,12.6 14.1,12.1C14.1,10.9 13.1,9.9 11.9,9.9C11.4,9.9 10.9,10 10.4,10.2L9.2,9C10,8.4 11,8 12,8Z"/></svg>
+          </div>
+          <h3>Oral Surgery & Extractions</h3>
+          <p>Pain-free and biological removal of impacted wisdom teeth or non-restorable dental structures under advanced local anaesthesia or conscious sedation.</p>
+          <div class="service-details">
+            <span class="service-meta">Duration: <span>45-90 min</span></span>
+            <span class="service-learn-more" onclick="activateServiceBooking('Oral Surgery & Extractions')">Book Visit &rarr;</span>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="footer-bottom">
-        <p>&copy; 2026 Aura Dental Studio. All rights reserved. Designed for Premium Health Care.</p>
-        <div style="display:flex; gap: 1.5rem;">
-          <a href="#" style="color:inherit; text-decoration:none">Privacy Policy</a>
-          <a href="#" style="color:inherit; text-decoration:none">Terms of Service</a>
+  <!-- --- MEET THE SPECIALISTS --- -->
+  <section id="team" class="section-padding tooth-map-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Expert <span class="gradient-text">Dental Specialists</span></h2>
+        <p>Our team of highly-trained dentists combines clinical mastery with empathetic patient-first dental services.</p>
+      </div>
+      
+      <div class="team-grid">
+        <!-- Dr 1 -->
+        <div class="glass-card team-card">
+          <div class="doctor-avatar-box">
+            <div class="doctor-avatar-circle">
+              <!-- Custom clean vector headshot structure -->
+              <svg class="doctor-placeholder-svg" viewBox="0 0 24 24">
+                <path d="M12,2A5,5 0 0,0 7,7V8A5,5 0 0,0 12,13A5,5 0 0,0 17,8V7A5,5 0 0,0 12,2M12,15C7.58,15 4,17.24 4,20V22H20V20C20,17.24 16.42,15 12,15Z"/>
+              </svg>
+              <div class="doctor-status"></div>
+            </div>
+          </div>
+          <h3>Dr. Sharada Hegde</h3>
+          <p class="doctor-title">Chief Endodontist & Director</p>
+          <p class="doctor-bio">BDS, MDS. 15+ years of dedicated clinical experience in micro-endodontics, biological root canals, and restorative treatments.</p>
+          <div class="doctor-tags">
+            <span class="doctor-tag">Endodontics</span>
+            <span class="doctor-tag">Restorative</span>
+          </div>
+          <button class="btn btn-accent" style="width: 100%;" onclick="activateDoctorBooking('Dr. Sharada Hegde')">Book With Dr. Sharada</button>
         </div>
+        
+        <!-- Dr 2 -->
+        <div class="glass-card team-card">
+          <div class="doctor-avatar-box">
+            <div class="doctor-avatar-circle">
+              <svg class="doctor-placeholder-svg" viewBox="0 0 24 24">
+                <path d="M12,2A5,5 0 0,0 7,7V8A5,5 0 0,0 12,13A5,5 0 0,0 17,8V7A5,5 0 0,0 12,2M12,15C7.58,15 4,17.24 4,20V22H20V20C20,17.24 16.42,15 12,15Z"/>
+              </svg>
+              <div class="doctor-status"></div>
+            </div>
+          </div>
+          <h3>Dr. Rohan Shetty</h3>
+          <p class="doctor-title">Oral & Implant Surgeon</p>
+          <p class="doctor-bio">MDS in Oral & Maxillofacial Surgery. Specialist in guided implantology, biological bone grafting, and wisdom tooth extractions.</p>
+          <div class="doctor-tags">
+            <span class="doctor-tag">Implantology</span>
+            <span class="doctor-tag">Surgery</span>
+          </div>
+          <button class="btn btn-accent" style="width: 100%;" onclick="activateDoctorBooking('Dr. Rohan Shetty')">Book With Dr. Rohan</button>
+        </div>
+        
+        <!-- Dr 3 -->
+        <div class="glass-card team-card">
+          <div class="doctor-avatar-box">
+            <div class="doctor-avatar-circle">
+              <svg class="doctor-placeholder-svg" viewBox="0 0 24 24">
+                <path d="M12,2A5,5 0 0,0 7,7V8A5,5 0 0,0 12,13A5,5 0 0,0 17,8V7A5,5 0 0,0 12,2M12,15C7.58,15 4,17.24 4,20V22H20V20C20,17.24 16.42,15 12,15Z"/>
+              </svg>
+              <div class="doctor-status"></div>
+            </div>
+          </div>
+          <h3>Dr. Ananya Sen</h3>
+          <p class="doctor-title">Orthodontist & Aesthetic Dentist</p>
+          <p class="doctor-bio">Certified Invisalign provider with specialization in clear aligners, smile designing, porcelain veneers, and whitening.</p>
+          <div class="doctor-tags">
+            <span class="doctor-tag">Invisalign</span>
+            <span class="doctor-tag">Cosmetic</span>
+          </div>
+          <button class="btn btn-accent" style="width: 100%;" onclick="activateDoctorBooking('Dr. Ananya Sen')">Book With Dr. Ananya</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- PATIENT DASHBOARD --- -->
+  <section id="dashboard" class="section-padding dashboard-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Patient <span class="gradient-text">Care Dashboard</span></h2>
+        <p>View, track, and manage your scheduled clinic bookings in real-time. Changes sync instantly via local storage.</p>
+      </div>
+      
+      <div class="dashboard-wrapper">
+        <div class="dashboard-header-bar">
+          <div>
+            <h3>Your Dental Appointments</h3>
+            <p style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 5px;">Active session records stored in your web browser</p>
+          </div>
+          <div class="dashboard-filter-tabs">
+            <button class="dash-filter-btn active" onclick="filterDashboard('all')">All Slots</button>
+            <button class="dash-filter-btn" onclick="filterDashboard('active')">Confirmed</button>
+            <button class="dash-filter-btn" onclick="filterDashboard('canceled')">Canceled</button>
+          </div>
+        </div>
+        
+        <div class="dashboard-appointments-list" id="dashboardList">
+          <!-- Dynamically populated or empty state -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CONTACT & INFORMATION --- -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>Connect <span class="gradient-text">With Sharada Dental</span></h2>
+        <p>Have a question or looking to visit our clinic? Reach out to us below or visit our clinical chambers directly.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <div class="contact-info-cards">
+          <!-- Card 1 -->
+          <div class="glass-card contact-item-card">
+            <div class="contact-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A8,8 0 0,0 4,10C4,15.25 12,22 12,22C12,22 20,15.25 20,10A8,8 0 0,0 12,2Z"/></svg>
+            </div>
+            <div class="contact-text-box">
+              <h4>Clinic Location</h4>
+              <p>Sharada Dental Plaza, 2nd Floor, Main Arch Road, Bangalore, India</p>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="glass-card contact-item-card">
+            <div class="contact-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+            </div>
+            <div class="contact-text-box">
+              <h4>Phone & Support</h4>
+              <p>General Enquiries: +91 80 4991 2288<br>Emergency Care: +91 99008 12345</p>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="glass-card contact-item-card">
+            <div class="contact-icon-box">
+              <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z"/></svg>
+            </div>
+            <div class="contact-text-box">
+              <h4>Business Hours</h4>
+              <p>Monday - Saturday: 9:00 AM - 8:00 PM<br>Sunday: Emergency Call-On Only</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="map-mock-box">
+          <div class="map-mock-placeholder">
+            <div class="map-pin-box">
+              <svg viewBox="0 0 24 24"><path d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A8,8 0 0,0 4,10C4,15.25 12,22 12,22C12,22 20,15.25 20,10A8,8 0 0,0 12,2Z"/></svg>
+            </div>
+            <h4>Clinic Interactive Location Map</h4>
+            <p>Our biological facility is centrally located in Bangalore with dedicated patient parking facilities.</p>
+            <button class="btn btn-secondary" onclick="window.open('https://maps.google.com', '_blank')">Open In Google Maps</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-logo-box">
+        <a href="#home" class="logo" style="margin-bottom: 10px;">
+          <img class="logo-icon" src="data:image/svg+xml,%3csvg%20width='120'%20height='120'%20viewBox='0%200%20120%20120'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cdefs%3e%3clinearGradient%20id='logoGradient'%20x1='18'%20y1='12'%20x2='102'%20y2='108'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%230EA5E9'/%3e%3cstop%20offset='1'%20stop-color='%2306B6D4'/%3e%3c/linearGradient%3e%3clinearGradient%20id='logoGlow'%20x1='34'%20y1='24'%20x2='88'%20y2='98'%20gradientUnits='userSpaceOnUse'%3e%3cstop%20stop-color='%23FFFFFF'%20stop-opacity='0.9'/%3e%3cstop%20offset='1'%20stop-color='%23FFFFFF'%20stop-opacity='0.1'/%3e%3c/linearGradient%3e%3c/defs%3e%3ccircle%20cx='60'%20cy='60'%20r='52'%20fill='url(%23logoGradient)'/%3e%3ccircle%20cx='60'%20cy='60'%20r='44'%20fill='%230B1222'%20fill-opacity='0.08'/%3e%3cpath%20d='M60%2020C48.5%2020%2040%2028.5%2040%2040C40%2044.8%2042%2049.2%2045%2052.4C37.4%2055.5%2032%2063%2032%2072C32%2086.4%2043.6%2098%2058%2098H62C76.4%2098%2088%2086.4%2088%2072C88%2063%2082.6%2055.5%2075%2052.4C78%2049.2%2080%2044.8%2080%2040C80%2028.5%2071.5%2020%2060%2020Z'%20fill='url(%23logoGlow)'%20fill-opacity='0.92'/%3e%3cpath%20d='M56%2044C56%2039.6%2059.6%2036%2064%2036C68.4%2036%2072%2039.6%2072%2044V53H56V44Z'%20fill='%23F8FAFC'/%3e%3cpath%20d='M49%2056C49%2051.6%2052.6%2048%2057%2048H63C67.4%2048%2071%2051.6%2071%2056V66H49V56Z'%20fill='%23F8FAFC'/%3e%3cpath%20d='M42%2069C42%2063.6%2046.6%2059%2052%2059H68C73.4%2059%2078%2063.6%2078%2069V76H42V69Z'%20fill='%23F8FAFC'/%3e%3cpath%20d='M44%2085C51.8%2092.5%2068.2%2092.5%2076%2085'%20stroke='%23F8FAFC'%20stroke-width='4'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3ccircle%20cx='86'%20cy='36'%20r='6'%20fill='%23DBEAFE'%20fill-opacity='0.9'/%3e%3ccircle%20cx='92'%20cy='44'%20r='3'%20fill='%23BFDBFE'%20fill-opacity='0.85'/%3e%3c/svg%3e" alt="Sharada Dental logo" />
+          <span>SHARADA <span class="gradient-text">DENTAL</span></span>
+        </a>
+        <p>Providing biological, metal-free, and minimally invasive premium family dental services under one roof.</p>
+        <div class="footer-socials">
+          <a class="social-icon-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.2 10.44 21.95V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.94 8.62 13.55 9.4 13.55 10.2V12.06H16.33L15.89 14.96H13.55V21.95C18.34 21.2 22 17.06 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+          </a>
+          <a class="social-icon-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4A3.6,3.6 0 0,0 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6A3.6,3.6 0 0,0 16.4,4H7.6M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5Z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Clinic Services</h4>
+        <ul>
+          <li><a href="#services">Root Canal Treatment</a></li>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Laser Teeth Whitening</a></li>
+          <li><a href="#services">Invisalign & Alignment</a></li>
+          <li><a href="#services">Clinical Scaling</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-newsletter">
+        <h4>Dental News Tips</h4>
+        <p>Subscribe to receive biological dental tips, healthy recipe alerts, and dental schedule offers.</p>
+        <form class="footer-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="Your email address" required>
+          <button class="btn btn-primary" style="padding: 10px 20px;">Join</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div class="footer-disclaimer">
+        Disclaimer: The information provided on this dental clinic website (including the visual tooth map symptoms recommender and symptoms chat assistant) is solely for educational purposes and is not a substitute for professional clinical diagnosis.
+      </div>
+      <div>
+        &copy; 2026 Sharada Dental Clinic. All Rights Reserved.
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="app.js"></script>
+  <!-- --- BOOKING WIZARD MODAL --- -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="glass-card wizard-modal">
+      <button class="close-modal" onclick="closeBookingWizard()" aria-label="Close Modal">&times;</button>
+      
+      <!-- Progress Bar Indicators -->
+      <div class="wizard-progress">
+        <div class="progress-bar-fill" id="progressBarFill"></div>
+        <div class="progress-step active" id="stepIndicator1">
+          <span class="step-number">1</span>
+          <span class="step-label">Treatment</span>
+        </div>
+        <div class="progress-step" id="stepIndicator2">
+          <span class="step-number">2</span>
+          <span class="step-label">Doctor</span>
+        </div>
+        <div class="progress-step" id="stepIndicator3">
+          <span class="step-number">3</span>
+          <span class="step-label">Schedule</span>
+        </div>
+        <div class="progress-step" id="stepIndicator4">
+          <span class="step-number">4</span>
+          <span class="step-label">Details</span>
+        </div>
+        <div class="progress-step" id="stepIndicator5">
+          <span class="step-number">5</span>
+          <span class="step-label">Confirmed</span>
+        </div>
+      </div>
+      
+      <!-- STEP 1: CHOOSE TREATMENT -->
+      <div class="wizard-step active" id="step1">
+        <h3>Choose Your Treatment</h3>
+        <p class="step-desc">Select the clinical treatment you want to book below.</p>
+        
+        <div class="booking-items-grid" id="treatmentsBookingGrid">
+          <!-- Pre-filled dynamically -->
+        </div>
+      </div>
+      
+      <!-- STEP 2: CHOOSE DENTIST -->
+      <div class="wizard-step" id="step2">
+        <h3>Select a Dentist</h3>
+        <p class="step-desc">Select which dental specialist you wish to consult.</p>
+        
+        <div class="dentist-select-grid" id="dentistsBookingGrid">
+          <!-- Pre-filled dynamically -->
+        </div>
+      </div>
+      
+      <!-- STEP 3: SCHEDULE DATE & SLOTS -->
+      <div class="wizard-step" id="step3">
+        <h3>Choose Date & Time Slot</h3>
+        <p class="step-desc">Select an available appointment date and a live slot below.</p>
+        
+        <div class="datetime-container">
+          <div class="calendar-box">
+            <div class="calendar-header">
+              <h4 id="calendarMonthYear">May 2026</h4>
+              <div style="display: flex; gap: 5px;">
+                <button class="calendar-nav-btn" onclick="changeMonth(-1)">&larr;</button>
+                <button class="calendar-nav-btn" onclick="changeMonth(1)">&rarr;</button>
+              </div>
+            </div>
+            <div class="calendar-weekdays">
+              <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+            </div>
+            <div class="calendar-days" id="calendarDays">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
+          
+          <div class="slots-box">
+            <div class="slots-header-info">
+              Selected: <span id="slotsSelectedDateDisplay">May 25, 2026</span>
+            </div>
+            <div class="slots-scroll-area">
+              <div class="slots-group-title">Morning Slots</div>
+              <div class="slots-grid" id="morningSlotsGrid">
+                <!-- slots filled by js -->
+              </div>
+              
+              <div class="slots-group-title">Afternoon Slots</div>
+              <div class="slots-grid" id="afternoonSlotsGrid">
+                <!-- slots filled by js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- STEP 4: CONTACT & DETAILS -->
+      <div class="wizard-step" id="step4">
+        <h3>Provide Patient Details</h3>
+        <p class="step-desc">Fill in the contact information below to finalize your booking registration.</p>
+        
+        <div class="booking-form-grid">
+          <div class="form-group">
+            <label for="bookingName">Patient Full Name *</label>
+            <input type="text" class="form-control" id="bookingName" placeholder="e.g. John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="bookingPhone">Contact Phone Number *</label>
+            <input type="tel" class="form-control" id="bookingPhone" placeholder="e.g. +91 98765 43210" required>
+          </div>
+          <div class="form-group full-width">
+            <label for="bookingEmail">Email Address *</label>
+            <input type="email" class="form-control" id="bookingEmail" placeholder="e.g. john@example.com" required>
+          </div>
+          <div class="form-group full-width">
+            <label for="bookingNote">Reason for Visit / Symptoms Note</label>
+            <textarea class="form-control" id="bookingNote" rows="3" placeholder="Describe any dental problems or requests here..."></textarea>
+          </div>
+        </div>
+      </div>
+      
+      <!-- STEP 5: SUCCESS -->
+      <div class="wizard-step" id="step5">
+        <div class="success-screen">
+          <div class="success-badge-box">
+            <svg viewBox="0 0 24 24"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+          </div>
+          <h3>Appointment Confirmed!</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;">Your slot has been successfully booked at Sharada Dental Clinic.</p>
+          
+          <div class="success-receipt" id="successReceipt">
+            <!-- Rendered by JS -->
+          </div>
+          
+          <div style="display: flex; gap: 15px; justify-content: center;">
+            <button class="btn btn-secondary" onclick="downloadMockPass()">Download Booking Slip</button>
+            <button class="btn btn-primary" onclick="closeBookingWizard()">Go to My Dashboard</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Wizard Navigation Controls in footer -->
+      <div class="wizard-footer" id="wizardFooter">
+        <button class="btn btn-secondary" id="wizardPrevBtn" onclick="navigateWizardStep(-1)">Back</button>
+        <div class="wizard-footer-right">
+          <button class="btn btn-primary" id="wizardNextBtn" onclick="navigateWizardStep(1)">Next Step</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- --- FLOATING CHAT WIDGET --- -->
+  <div class="chatbot-trigger" id="chatTrigger" onclick="toggleChatPanel()">
+    <svg viewBox="0 0 24 24">
+      <path d="M12,2A10,10 0 0,0 2,12C2,13.9 2.5,15.68 3.4,17.22L2.03,21.3C1.9,21.7 2.3,22.1 2.7,21.97L6.78,20.6C8.32,21.5 10.1,22 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20C10.3,20 8.78,19.56 7.47,18.78L7.15,18.59L4.62,19.43L5.47,16.9L5.27,16.57C4.47,15.26 4,13.7 4,12A8,8 0 0,1 12,4M8.5,11A1.5,1.5 0 0,0 7,12.5A1.5,1.5 0 0,0 8.5,14A1.5,1.5 0 0,0 10,12.5A1.5,1.5 0 0,0 8.5,11M15.5,11A1.5,1.5 0 0,0 14,12.5A1.5,1.5 0 0,0 15.5,14A1.5,1.5 0 0,0 17,12.5A1.5,1.5 0 0,0 15.5,11Z"/>
+    </svg>
+    <div class="chatbot-unread" id="chatUnreadCount">1</div>
+  </div>
+
+  <div class="glass-card chatbot-panel" id="chatPanel">
+    <div class="chat-header">
+      <div class="chat-clinic-profile">
+        <div class="chat-bot-avatar">
+          <svg viewBox="0 0 24 24">
+            <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A3.5,3.5 0 0,0 8.5,9.5C8.5,11.4 10,13 12,13C14,13 15.5,11.4 15.5,9.5C15.5,7.6 14,6 12,6M12,15C9.3,15 4,16.3 4,19V20H20V19C20,16.3 14.7,15 12,15Z"/>
+          </svg>
+        </div>
+        <div class="chat-clinic-name">
+          <h4>Sharada Dental Bot</h4>
+          <div class="chat-clinic-status">Online Helpdesk</div>
+        </div>
+      </div>
+      <button class="chat-close-btn" onclick="toggleChatPanel()">&times;</button>
+    </div>
+    
+    <div class="chat-body" id="chatBody">
+      <div class="chat-msg msg-bot">
+        Hello! I am your Sharada Clinic Assistant. You can check your oral health symptoms, view services, or start a booking right here.
+        <div class="chat-quick-actions">
+          <span class="chat-action-tag" onclick="botTriggerQuery('Check Bleeding Gums')">Bleeding Gums</span>
+          <span class="chat-action-tag" onclick="botTriggerQuery('Check Toothache')">Toothache</span>
+          <span class="chat-action-tag" onclick="botTriggerQuery('Check Whitening prices')">Whitening Cost</span>
+          <span class="chat-action-tag" onclick="botTriggerQuery('Book Appointment')">Book Appointment</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chat-footer">
+      <input type="text" id="chatInput" placeholder="Ask about symptoms, cost or times..." onkeydown="if(event.key === 'Enter') sendChatMessage()">
+      <button class="chat-send-btn" onclick="sendChatMessage()">
+        <svg viewBox="0 0 24 24"><path d="M2,21L23,12L2,3V10L17,12L2,14V21Z"/></svg>
+      </button>
+    </div>
+  </div>
+
 </body>
 </html>
